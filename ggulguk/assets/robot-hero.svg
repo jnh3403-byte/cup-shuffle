@@ -1,0 +1,48 @@
+<svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GGULGUK robot placeholder">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce8f7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d9bff"/>
+      <stop offset="1" stop-color="#006CFF"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bcdcff"/>
+      <stop offset="1" stop-color="#8ec4ff"/>
+    </linearGradient>
+    <radialGradient id="led" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fc0ff"/>
+      <stop offset="1" stop-color="#006CFF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- water line -->
+  <ellipse cx="320" cy="360" rx="270" ry="34" fill="url(#water)" opacity="0.55"/>
+  <ellipse cx="320" cy="360" rx="200" ry="22" fill="#ffffff" opacity="0.4"/>
+
+  <!-- hull -->
+  <path d="M120 300 Q320 250 520 300 L500 336 Q320 372 140 336 Z" fill="url(#accent)"/>
+  <!-- main body -->
+  <path d="M150 300 Q320 150 490 300 Q490 316 470 320 L170 320 Q150 316 150 300 Z" fill="url(#body)" stroke="#c3d6ee" stroke-width="1.5"/>
+  <!-- deck highlight -->
+  <path d="M195 262 Q320 195 445 262 Q320 232 195 262 Z" fill="#ffffff" opacity="0.7"/>
+
+  <!-- intake mouth (front) with glowing edge -->
+  <path d="M245 300 Q320 276 395 300 L385 320 L255 320 Z" fill="#0a2a5e"/>
+  <path d="M255 300 Q320 282 385 300" fill="none" stroke="url(#led)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- camera pod -->
+  <circle cx="320" cy="220" r="22" fill="#111111"/>
+  <circle cx="320" cy="220" r="12" fill="url(#accent)"/>
+  <circle cx="325" cy="215" r="4" fill="#ffffff" opacity="0.8"/>
+
+  <!-- LED strips -->
+  <rect x="210" y="288" width="60" height="6" rx="3" fill="url(#led)"/>
+  <rect x="370" y="288" width="60" height="6" rx="3" fill="url(#led)"/>
+
+  <!-- side sensor lights -->
+  <circle cx="180" cy="300" r="6" fill="url(#led)"/>
+  <circle cx="460" cy="300" r="6" fill="url(#led)"/>
+</svg>

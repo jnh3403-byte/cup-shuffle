@@ -1,0 +1,50 @@
+<svg viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GGULGUK top view placeholder">
+  <defs>
+    <radialGradient id="tbody" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8e6f7"/>
+    </radialGradient>
+    <linearGradient id="tacc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d9bff"/>
+      <stop offset="1" stop-color="#006CFF"/>
+    </linearGradient>
+    <radialGradient id="tled" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fc0ff"/>
+      <stop offset="1" stop-color="#006CFF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- soft shadow -->
+  <ellipse cx="260" cy="270" rx="200" ry="200" fill="#006CFF" opacity="0.06"/>
+
+  <!-- outer hull -->
+  <rect x="90" y="70" width="340" height="380" rx="120" fill="url(#tacc)"/>
+  <!-- deck -->
+  <rect x="108" y="88" width="304" height="344" rx="108" fill="url(#tbody)" stroke="#c3d6ee" stroke-width="1.5"/>
+
+  <!-- front intake -->
+  <path d="M175 120 Q260 96 345 120 L330 150 Q260 132 190 150 Z" fill="#0a2a5e"/>
+  <path d="M190 148 Q260 132 330 148" fill="none" stroke="url(#tled)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- central camera -->
+  <circle cx="260" cy="210" r="30" fill="#111111"/>
+  <circle cx="260" cy="210" r="16" fill="url(#tacc)"/>
+  <circle cx="267" cy="203" r="5" fill="#ffffff" opacity="0.8"/>
+
+  <!-- net cartridge bay -->
+  <rect x="205" y="255" width="110" height="120" rx="18" fill="#eef4ff" stroke="#c3d6ee" stroke-width="1.5"/>
+  <line x1="230" y1="280" x2="290" y2="280" stroke="#b7cdea" stroke-width="4" stroke-linecap="round"/>
+  <line x1="230" y1="300" x2="290" y2="300" stroke="#b7cdea" stroke-width="4" stroke-linecap="round"/>
+  <line x1="230" y1="320" x2="290" y2="320" stroke="#b7cdea" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- LED status strips (sides) -->
+  <rect x="126" y="200" width="8" height="120" rx="4" fill="url(#tled)"/>
+  <rect x="386" y="200" width="8" height="120" rx="4" fill="url(#tled)"/>
+
+  <!-- wheels (folded, left/right) -->
+  <rect x="96" y="330" width="30" height="70" rx="14" fill="#111111"/>
+  <rect x="394" y="330" width="30" height="70" rx="14" fill="#111111"/>
+
+  <!-- rear vents -->
+  <circle cx="260" cy="405" r="10" fill="url(#tled)"/>
+</svg>

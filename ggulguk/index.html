@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GGULGUK — A smarter way to clean the ocean</title>
+  <meta name="description" content="GGULGUK, 자율주행 해양 쓰레기 수거 로봇. 더 스마트하게 바다를 청소하는 방법." />
+
+  <!-- Pretendard -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ 진행 표시 ============ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ 네비게이션 ============ -->
+  <nav class="nav" id="nav" aria-label="주요 메뉴">
+    <a class="nav__brand" href="#hero">GGULGUK</a>
+    <div class="nav__links">
+      <a href="#solution">기술</a>
+      <a href="#features">기능</a>
+      <a href="#flow">작동 방식</a>
+      <a href="#specs">사양</a>
+    </div>
+    <a class="nav__cta" href="#final">문의하기</a>
+  </nav>
+
+  <!-- ============ 01 HERO ============ -->
+  <header class="hero" id="hero">
+    <div class="hero__sky" aria-hidden="true"></div>
+    <svg class="hero__waves" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+      <path class="wave wave--1" d="M0,160 C240,220 480,100 720,140 C960,180 1200,240 1440,180 L1440,320 L0,320 Z"></path>
+      <path class="wave wave--2" d="M0,200 C280,150 520,240 760,200 C1000,160 1220,220 1440,190 L1440,320 L0,320 Z"></path>
+      <path class="wave wave--3" d="M0,240 C300,290 560,210 820,250 C1080,290 1260,240 1440,260 L1440,320 L0,320 Z"></path>
+    </svg>
+
+    <div class="hero__inner">
+      <div class="hero__copy reveal">
+        <p class="eyebrow">Autonomous Ocean Cleaning Robot</p>
+        <h1 class="hero__title">GGULGUK</h1>
+        <p class="hero__lead">혁신적 해양 쓰레기 수거 로봇</p>
+        <p class="hero__sub">A smarter way to clean the ocean.</p>
+      </div>
+
+      <div class="hero__stage" id="heroStage">
+        <div class="product product--float" id="heroProduct" data-tilt>
+          <!-- SVG 제품 플레이스홀더 (실제 렌더로 교체 예정) -->
+          <img class="product__img" src="assets/robot-hero.svg" alt="GGULGUK 해양 쓰레기 수거 로봇" width="640" height="440" />
+          <div class="product__glow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#problem" aria-label="아래로 스크롤">
+      <span>Scroll</span>
+      <span class="scroll-hint__dot" aria-hidden="true"></span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============ 02 PROBLEM ============ -->
+    <section class="section problem" id="problem">
+      <div class="wrap">
+        <p class="section__eyebrow reveal">The Problem</p>
+        <h2 class="section__title reveal">
+          매년 <span class="figure" data-count="11" data-suffix="M">0</span>톤의<br />
+          플라스틱이 바다로 흘러갑니다.
+        </h2>
+        <p class="section__lead reveal">
+          해양 플라스틱 오염은 매년 심각해지지만, 기존 수거 방식은 사람과 비용에
+          기대고 있습니다. GGULGUK은 이 문제를 자율주행으로 다시 설계합니다.
+        </p>
+
+        <div class="stat-grid">
+          <div class="stat-card reveal">
+            <span class="stat-card__num" data-count="80" data-suffix="%">0</span>
+            <span class="stat-card__label">인력 의존 수거의 낮은 효율</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-card__num" data-count="3" data-suffix="x">0</span>
+            <span class="stat-card__label">계속 늘어나는 관리 비용</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-card__num" data-count="24" data-suffix="/7">0</span>
+            <span class="stat-card__label">사람이 닿기 힘든 상시 운용</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 SOLUTION ============ -->
+    <section class="section solution" id="solution">
+      <div class="wrap solution__wrap">
+        <div class="solution__stage">
+          <div class="product product--rotate" id="solutionProduct">
+            <img class="product__img" src="assets/robot-top.svg" alt="GGULGUK 상단 구조" width="520" height="520" />
+            <!-- 기능 핫스팟 -->
+            <button class="hotspot" style="--x:22%;--y:30%" data-feature="camera" aria-label="Camera"></button>
+            <button class="hotspot" style="--x:78%;--y:34%" data-feature="led" aria-label="LED Status"></button>
+            <button class="hotspot" style="--x:50%;--y:20%" data-feature="net" aria-label="Auto Net Cartridge"></button>
+            <button class="hotspot" style="--x:30%;--y:70%" data-feature="clean" aria-label="Self Cleaning"></button>
+            <button class="hotspot" style="--x:72%;--y:68%" data-feature="backflow" aria-label="Anti Backflow"></button>
+            <button class="hotspot" style="--x:50%;--y:82%" data-feature="wheel" aria-label="Wheel Mobility"></button>
+          </div>
+        </div>
+
+        <div class="solution__text">
+          <p class="section__eyebrow reveal">The Solution</p>
+          <h2 class="section__title section__title--sm reveal">
+            한 대에 담은<br />여섯 개의 핵심 기술.
+          </h2>
+          <ul class="feature-list" id="featureList">
+            <li class="feature-list__item is-active" data-feature="camera">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>Camera Vision</h3>
+                <p>비전 카메라가 수면 위 쓰레기를 실시간으로 인식합니다.</p>
+              </div>
+            </li>
+            <li class="feature-list__item" data-feature="clean">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>Self Cleaning</h3>
+                <p>수거 유닛이 스스로 세척되어 유지보수 부담을 줄입니다.</p>
+              </div>
+            </li>
+            <li class="feature-list__item" data-feature="backflow">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>Anti Backflow</h3>
+                <p>역류 방지 구조로 담긴 쓰레기가 다시 빠져나가지 않습니다.</p>
+              </div>
+            </li>
+            <li class="feature-list__item" data-feature="led">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>LED Status</h3>
+                <p>은은한 LED로 작동 상태를 한눈에 확인할 수 있습니다.</p>
+              </div>
+            </li>
+            <li class="feature-list__item" data-feature="net">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>Auto Net Cartridge</h3>
+                <p>가득 찬 네트를 자동으로 교체해 운용을 멈추지 않습니다.</p>
+              </div>
+            </li>
+            <li class="feature-list__item" data-feature="wheel">
+              <span class="feature-list__dot"></span>
+              <div>
+                <h3>Wheel Mobility</h3>
+                <p>바퀴가 펼쳐져 물과 육상을 자유롭게 이동합니다.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 PRODUCT SHOWCASE (Sticky) ============ -->
+    <section class="showcase" id="showcase">
+      <div class="showcase__sticky">
+        <div class="showcase__stage">
+          <div class="product" id="showcaseProduct">
+            <img class="product__img" src="assets/robot-hero.svg" alt="GGULGUK 360도 뷰" width="600" height="420" />
+            <div class="product__glow" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="showcase__captions">
+          <p class="showcase__caption" data-step="0">정면에서 본 유선형 설계</p>
+          <p class="showcase__caption" data-step="1">측면의 수거 흡입구</p>
+          <p class="showcase__caption" data-step="2">바다 위 자율 항해</p>
+          <p class="showcase__caption" data-step="3">바퀴를 펼친 육상 이동</p>
+        </div>
+      </div>
+      <div class="showcase__spacer"></div>
+    </section>
+
+    <!-- ============ 05 CORE FEATURES ============ -->
+    <section class="section features" id="features">
+      <div class="wrap">
+        <p class="section__eyebrow reveal">Core Features</p>
+        <h2 class="section__title section__title--sm reveal">필요한 모든 것을, 한 대에.</h2>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/></svg>
+            </div>
+            <h3>Camera Vision</h3>
+            <p>딥러닝 비전으로 부유 쓰레기를 실시간 탐지하고 경로를 계산합니다.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6 6l1.5 1.5M18 18l-1.5-1.5"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Self Cleaning</h3>
+            <p>수거 모듈이 스스로 세척되어 장기 운용에도 성능을 유지합니다.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16M4 12l4-4M4 12l4 4"/><path d="M20 6v12"/></svg>
+            </div>
+            <h3>Anti Backflow</h3>
+            <p>일방향 게이트가 수거된 쓰레기의 역류를 원천 차단합니다.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 7V5M16 7V5"/></svg>
+            </div>
+            <h3>LED Status</h3>
+            <p>상태를 색으로 표현해 원거리에서도 즉시 파악할 수 있습니다.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><path d="M6 4h12v6a6 6 0 0 1-12 0z"/><path d="M9 20h6M12 16v4"/></svg>
+            </div>
+            <h3>Auto Net Cartridge</h3>
+            <p>카트리지형 네트를 자동 교체해 무중단 수거를 실현합니다.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M10 17h4M5 12h14l-2-5H7z"/></svg>
+            </div>
+            <h3>Wheel Mobility</h3>
+            <p>접이식 바퀴로 수상과 육상을 매끄럽게 오갑니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 OPERATION FLOW ============ -->
+    <section class="section flow" id="flow">
+      <div class="wrap">
+        <p class="section__eyebrow reveal">Operation Flow</p>
+        <h2 class="section__title section__title--sm reveal">수거부터 충전까지, 스스로.</h2>
+
+        <ol class="timeline" id="timeline">
+          <li class="timeline__step"><span class="timeline__no">01</span><h3>Trash Collection</h3><p>쓰레기 수거</p></li>
+          <li class="timeline__step"><span class="timeline__no">02</span><h3>Storage</h3><p>내부 저장</p></li>
+          <li class="timeline__step"><span class="timeline__no">03</span><h3>Monitoring</h3><p>상태 모니터링</p></li>
+          <li class="timeline__step"><span class="timeline__no">04</span><h3>Auto Net Change</h3><p>네트 자동 교체</p></li>
+          <li class="timeline__step"><span class="timeline__no">05</span><h3>Docking</h3><p>스테이션 도킹</p></li>
+          <li class="timeline__step"><span class="timeline__no">06</span><h3>Charging</h3><p>자동 충전</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 07 APPLICATIONS ============ -->
+    <section class="section apps" id="apps">
+      <div class="wrap">
+        <p class="section__eyebrow reveal">Applications</p>
+        <h2 class="section__title section__title--sm reveal">어디든, 물이 있는 곳이라면.</h2>
+
+        <div class="app-grid">
+          <div class="app-card reveal" data-app="marina"><span>Marina</span><small>마리나</small></div>
+          <div class="app-card reveal" data-app="harbor"><span>Harbor</span><small>항만</small></div>
+          <div class="app-card reveal" data-app="river"><span>River</span><small>하천</small></div>
+          <div class="app-card reveal" data-app="lake"><span>Lake</span><small>호수</small></div>
+          <div class="app-card reveal" data-app="beach"><span>Beach</span><small>해변</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 SPECIFICATIONS ============ -->
+    <section class="section specs" id="specs">
+      <div class="wrap">
+        <p class="section__eyebrow reveal">Specifications</p>
+        <h2 class="section__title section__title--sm reveal">Engineered in detail.</h2>
+
+        <dl class="spec-table">
+          <div class="spec-row reveal"><dt>Dimensions</dt><dd>1,200 × 800 × 450 mm</dd></div>
+          <div class="spec-row reveal"><dt>Weight</dt><dd>32 kg</dd></div>
+          <div class="spec-row reveal"><dt>Battery</dt><dd>Li-ion 48V / 20Ah</dd></div>
+          <div class="spec-row reveal"><dt>Operating Time</dt><dd>최대 8시간</dd></div>
+          <div class="spec-row reveal"><dt>Maximum Speed</dt><dd>2.5 m/s</dd></div>
+          <div class="spec-row reveal"><dt>Storage Capacity</dt><dd>60 L</dd></div>
+          <div class="spec-row reveal"><dt>Detection Distance</dt><dd>최대 15 m</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 09 FINAL HERO ============ -->
+    <section class="final" id="final">
+      <svg class="final__waves" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave wave--1" d="M0,120 C360,60 720,160 1080,110 C1260,85 1350,120 1440,110 L1440,200 L0,200 Z"></path>
+        <path class="wave wave--2" d="M0,150 C360,110 720,180 1080,150 C1260,135 1350,160 1440,150 L1440,200 L0,200 Z"></path>
+      </svg>
+      <div class="final__inner reveal">
+        <h2 class="final__title">Reimagining<br />Ocean Cleaning.</h2>
+        <p class="final__brand">GGULGUK</p>
+        <a class="btn" href="#hero">Explore More</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 GGULGUK. A smarter way to clean the ocean.</p>
+    <p class="footer__note">이미지는 SVG 플레이스홀더입니다 — 실제 제품 렌더로 교체하세요.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
